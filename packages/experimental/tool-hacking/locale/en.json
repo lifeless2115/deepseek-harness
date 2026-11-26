@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Offensive tool bench",
+    "description": "Port scanning, LAN discovery, web probing and fuzzing, hash cracking, payload generation, and bounded execution of a catalog of offensive security tools."
+  }
+}
